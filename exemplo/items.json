@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Automated fry station",
+   "throughput_per_hour": 180,
+   "temp_control_pct": 94,
+   "timing_variance_s": 12,
+   "hygiene_pct": 92
+  },
+  {
+   "name": "Salad assembly arm",
+   "throughput_per_hour": 120,
+   "temp_control_pct": 88,
+   "timing_variance_s": 20,
+   "hygiene_pct": 96
+  },
+  {
+   "name": "Noodle cooker line",
+   "throughput_per_hour": 150,
+   "temp_control_pct": 97,
+   "timing_variance_s": 8,
+   "hygiene_pct": 90
+  },
+  {
+   "name": "Coffee bar robot",
+   "throughput_per_hour": 95,
+   "temp_control_pct": 92,
+   "timing_variance_s": 15,
+   "hygiene_pct": 94
+  },
+  {
+   "name": "Dish return and sorting",
+   "throughput_per_hour": 210,
+   "temp_control_pct": 70,
+   "timing_variance_s": 28,
+   "hygiene_pct": 78
+  }
+ ]
+}
