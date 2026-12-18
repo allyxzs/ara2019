@@ -1,0 +1,11 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: chmod +x bin/ara2019 && make check
+      - run: ./bin/ara2019 demo
+      - run: ./bin/ara2019 lab exemplo/items.json
